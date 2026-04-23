@@ -1,0 +1,18 @@
+{
+  "project_name": "\u05de\u05e0\u05d4\u05dc-\u05de\u05d0\u05d2\u05e8-\u05d6\u05d9\u05db\u05e8\u05d5\u05df",
+  "generated_at": "2026-04-23T14:02:02.647851+00:00",
+  "quality_profile": "production",
+  "documentation_policy": {
+    "no_emoji": true,
+    "plain_markdown": true
+  },
+  "stack": [
+    "cpp"
+  ],
+  "file_count": 13,
+  "artifacts": {
+    "readme": "README.md",
+    "architecture_doc": "docs/ARCHITECTURE.md",
+    "operations_doc": "docs/OPERATIONS.md"
+  }
+}
